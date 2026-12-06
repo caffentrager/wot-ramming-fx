@@ -1,0 +1,6 @@
+<root>
+    <id>cowboy0416.RammingFxAll</id>
+    <version>{{VERSION}}</version>
+    <name>Ramming FX on every hit</name>
+    <description>Shows the KR-1 ramming health bar effect on every hit the player deals.</description>
+</root>

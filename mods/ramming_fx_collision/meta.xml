@@ -1,0 +1,6 @@
+<root>
+    <id>cowboy0416.RammingFxCollision</id>
+    <version>{{VERSION}}</version>
+    <name>KR-1 ramming effect on vehicle collisions</name>
+    <description>Plays the KR-1 improved-ramming collision particles and sound on every vehicle-vs-vehicle collision.</description>
+</root>
