@@ -53,5 +53,6 @@ python27 build.py ramming_fx_collision 1.0.0
 
 ## 주의
 - **테스트 상태**: 클라이언트 소스를 읽고 작성했으며, 실제 게임에서의 동작은 사용자 테스트로 확인 중입니다. 특히 소리 재생, 충돌 모드, 설정창 연동은 아직 게임에서 확인되지 않았습니다.
+- **다른 모드와의 호환**: RammingFxAll은 게임의 차량 표식(머리 위 체력바) 처리 함수를 후킹합니다. 같은 부분을 건드리는 다른 표식(마커) 모드와 함께 쓰면 **작동하지 않거나 서로 충돌할 수 있습니다.** 문제가 생기면 다른 표식 모드를 빼고 확인해 보세요. / May not work, or may conflict, when used together with other vehicle-marker mods that hook the same code.
 - 이펙트/소리만 바꾸는 외형 모드이며 게임 성능이나 정보를 바꾸지 않습니다. 그래도 사용 전 공식 [금지 모드 안내](https://worldoftanks.com/content/guide/fair_play/prohibited_mods)를 확인하세요.
 - 이 저장소는 Wargaming과 무관한 비공식 모드이며, 게임 파일이나 에셋을 포함하지 않습니다. 모드는 설치된 클라이언트의 KR-1 데이터를 실행 시점에 참조할 뿐입니다.
